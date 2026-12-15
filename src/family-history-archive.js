@@ -560,7 +560,7 @@ const archive = {
       },
       {
         title: 'Marriage to Sarah Jane Burns',
-        text: 'Anthony Metcalf married Sarah Jane Burns in September 1862 at the Registrar’s Office in the City of Cork. The December 2026 audit reports a discrepancy between the family transcription (7 September) and the civil index (17 September, bride Sarah Burns); the register image must settle this. Both were recorded as of full age and previously unmarried. Anthony was a servant and named his father as John Metcalf, a farmer. Sarah Jane named her father as Patrick Burns, a soldier in the Royal Artillery. The record’s identification is independently supported by their son Enoch’s 1874 birth registration, which names his mother as Sarah Jane Metcalf, formerly Burns.',
+        text: 'Anthony Metcalf married Sarah Jane Burns on 17 September 1862 at the Registrar’s Office in the City of Cork, by licence (entry 47; the register image confirms the 17th, not the 7th of an earlier transcription, and gives the bride’s full name where the index shortens it to Sarah). Both were of full age, previously unmarried, and living at Queenstown, parish of Templerobin, County Cork. Anthony was a servant and named his father as John Metcalf, a servant. Sarah Jane named her father as Patrick Burns, a soldier in the Royal Artillery. The witnesses were Edward Scannell and Daniel Kenealy, and both parties signed. The record’s identification is independently supported by their son Enoch’s 1874 birth registration, which names his mother as Sarah Jane Metcalf, formerly Burns.',
         evidence: 'verified_primary',
         recordUrl: 'https://www.irishgenealogy.ie/view/?record_id=cima-3312224',
         recordLabel: 'View 1862 marriage record — Irish Genealogy',
@@ -580,7 +580,7 @@ const archive = {
     chapters: [
       {
         title: 'Marriage to Anthony Metcalf',
-        text: 'Sarah Jane Burns married Anthony Metcalf in September 1862 at the Registrar’s Office in the City of Cork. The December 2026 audit reports a discrepancy between the family transcription (7 September) and the civil index (17 September, bride Sarah Burns); the register image must settle this. She was recorded as a spinster of full age. Her father was Patrick Burns, a soldier in the Royal Artillery. Anthony was a bachelor and servant whose father was John Metcalf, a farmer.',
+        text: 'Sarah Jane Burns married Anthony Metcalf on 17 September 1862 at the Registrar’s Office in the City of Cork, by licence. The register gives her full name, Sarah Jane Burns, where the civil index shortens it to Sarah. She was a spinster of full age, living at Queenstown, parish of Templerobin, County Cork. Her father was Patrick Burns, a soldier in the Royal Artillery. Anthony was a bachelor and servant, also of Queenstown, whose father was John Metcalf, a servant.',
         evidence: 'verified_primary',
         recordUrl: 'https://www.irishgenealogy.ie/view/?record_id=cima-3312224',
         recordLabel: 'View 1862 marriage record — Irish Genealogy',
@@ -643,11 +643,11 @@ const verifiedRecords = {
     { title: '1926 Census', detail: 'Enoch Medcalf · age 51 · married head of household · Kilmacud Road, Stillorgan · with Mary and daughters Mary and Hannah', url: 'https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=467572', linkLabel: 'View 1926 census — National Archives' },
   ],
   'anthony-metcalf-enoch-father': [
-    { title: 'Marriage', detail: 'Anthony Metcalf and Sarah Jane Burns · September 1862 (7 or 17; unresolved) · Registrar’s Office, City of Cork · father John Metcalf, farmer', url: 'https://www.irishgenealogy.ie/view/?record_id=cima-3312224' },
+    { title: 'Marriage', detail: 'Anthony Metcalf and Sarah Jane Burns · 17 September 1862 · Registrar’s Office, City of Cork · both of Queenstown, Templerobin · father John Metcalf, servant · Group Registration ID 3312224', url: 'https://www.irishgenealogy.ie/view/?record_id=cima-3312224' },
     { title: 'Son’s birth', detail: 'Enoch Metcalf · 8 September 1874 · Altidore · father Anthony Metcalf, herd · Group Registration ID 8567511', url: 'https://www.irishgenealogy.ie/view/?record_id=cibi-8567511' },
   ],
   'sarah-jane-byrne': [
-    { title: 'Marriage', detail: 'Sarah Jane Burns and Anthony Metcalf · September 1862 (7 or 17; unresolved) · Registrar’s Office, City of Cork · father Patrick Burns, soldier, Royal Artillery', url: 'https://www.irishgenealogy.ie/view/?record_id=cima-3312224' },
+    { title: 'Marriage', detail: 'Sarah Jane Burns and Anthony Metcalf · 17 September 1862 · Registrar’s Office, City of Cork · both of Queenstown, Templerobin · father Patrick Burns, soldier, Royal Artillery · Group Registration ID 3312224', url: 'https://www.irishgenealogy.ie/view/?record_id=cima-3312224' },
     { title: 'Son’s birth', detail: 'Enoch Metcalf · 8 September 1874 · Altidore · mother Sarah Jane Metcalf, formerly Burns · Group Registration ID 8567511', url: 'https://www.irishgenealogy.ie/view/?record_id=cibi-8567511' },
   ],
   'hannah-medcalf-enoch-daughter': [
