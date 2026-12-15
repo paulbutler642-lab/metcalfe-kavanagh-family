@@ -529,7 +529,7 @@ const archive = {
       },
       {
         title: 'The accident at Stillorgan',
-        text: 'An inquest report describes Enoch, a gardener at The Grange, cycling from Kilmacud Road into Stillorgan Road on 5 December 1939 and colliding with a car on Stillorgan hill. Dr John Cathcart attributed his death to a fractured skull and laceration of the brain. The jury returned a verdict in line with the medical evidence and called the corner dangerous. The report dates the accident, but does not give an explicit calendar date of death. His granddaughter Catherine had also preserved an account of his cycling accident within the family.',
+        text: 'An inquest report describes Enoch, a gardener at The Grange, cycling from Kilmacud Road into Stillorgan Road on 5 December 1939 and colliding with a car on Stillorgan hill. Dr John Cathcart attributed his death to a fractured skull and laceration of the brain. The jury returned a verdict in line with the medical evidence and called the corner dangerous. The civil death register confirms Enoch died the same day, 5 December 1939, at Monkstown Hospital, Dun Laoghaire; he was registered twice (entries 60 and 66, cross-referenced), once on the coroner’s certificate following the inquest at Monkstown on 6 December. The register names the car as NI 3682, the property of the Very Reverend Canon Michael J. Hoy. His granddaughter Catherine had also preserved an account of his cycling accident within the family.',
         evidence: 'contemporary_newspaper',
         transcription: enochInquestTranscription,
         transcriptionSource: 'Irish Independent, 7 December 1939, page 9, “Dangerous Corner. Gardener’s Death.” Transcribed from a clipping supplied by Paul Butler. The scan begins and ends within this article; the newspaper masthead is not visible in the crop.',
@@ -537,7 +537,7 @@ const archive = {
         recordLabel: 'View 1939 death record — Irish Genealogy',
       },
     ],
-    notes: ['The newspaper report gives the accident date as 5 December 1939; that date is not automatically treated as his date of death. The December 2026 audit reports that the civil death index gives age 60, whereas the recorded 1874 birth implies age 65; the original register should be checked.', 'The marriage residence has been transcribed as “Straw House, Clontarf”. It has not been silently changed to “Strand House”.'],
+    notes: ['The death register gives Enoch’s age as “60 or 61” (entry 60) and “60 yrs” (entry 66), whereas the recorded 1874 birth implies age 65; the discrepancy is in the register itself and remains unresolved.', 'The marriage residence has been transcribed as “Straw House, Clontarf”. It has not been silently changed to “Strand House”.'],
   },
   'anthony medcalf': {
     aliases: ['Anthony Metcalf', 'Anthony Metcalfe'],
@@ -601,6 +601,7 @@ const archiveKeyByPersonId = {
 const verifiedRecords = {
   'john-medcalf-enoch-son': [
     { title: '1939 Register', detail: 'John Metcalfe · born 11 February 1898 · married · railway labourer · 2B Seagrave Road, Fulham, London', url: '/family-archive/john-metcalfe-1939-register-entry.jpg', linkLabel: 'View 1939 Register image' },
+    { title: 'Sister’s death registration', detail: 'John Metcalfe · informant, present at death · Hannah Metcalfe, 15 April 1933, Stillorgan · Group Registration ID 2811721', url: 'https://www.irishgenealogy.ie/view/?record_id=cide-2811721' },
   ],
   'william-metcalfe': [
     { title: 'Birth', detail: '6 May 1896 · Dublin South registration district · Group Registration ID 10637347', url: 'https://www.irishgenealogy.ie/view/?record_id=cibi-10637347' },
@@ -626,7 +627,7 @@ const verifiedRecords = {
   'anthony-medcalf': [
     { title: 'Birth', detail: 'Enoch Metcalf · 8 September 1874 · Altidore · father Anthony Metcalf, herd · mother Sarah Jane Metcalf, formerly Burns · Group Registration ID 8567511', url: 'https://www.irishgenealogy.ie/view/?record_id=cibi-8567511' },
     { title: 'Marriage', detail: 'Enoch Medcalf and Mary King · 23 July 1895 · Rathdown', url: 'https://www.irishgenealogy.ie/view/?record_id=cima-2226913' },
-    { title: 'Death', detail: 'Enoch Medcalf · December 1939 · Rathdown · exact death date pending register verification', url: 'https://www.irishgenealogy.ie/view/?record_id=cide-2102615' },
+    { title: 'Death', detail: 'Enoch Medcalf · 5 December 1939 · Monkstown Hospital, Dun Laoghaire · fractured skull and laceration of the brain · registered twice, entries 60 and 66 · Group Registration ID 2102615', url: 'https://www.irishgenealogy.ie/view/?record_id=cide-2102615' },
     { title: '1901 Census', detail: 'Enock Medcalf · age 26 · domestic servant coachman and head of family · 6 Galloping Green, Stillorgan · with Mary and sons William, John and Edward', url: 'https://nationalarchives.ie/collections/search-the-census/census-record/#id=5536924&c20_year=1901', linkLabel: 'View 1901 census — National Archives' },
     { title: '1911 Census', detail: 'Enoch Medcalf · age 36 · domestic gardener and head of family · 33 Stillorgan Road · with Mary and children William, John, Edward, Mary and Hannah', url: 'https://nationalarchives.ie/collections/search-the-census/census-record/#id=454237&c20_year=1911', linkLabel: 'View 1911 census — National Archives' },
     { title: '1926 Census', detail: 'Enoch Medcalf · age 51 · married head of household · Kilmacud Road, Stillorgan · with Mary and daughters Mary and Hannah', url: 'https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=467572', linkLabel: 'View 1926 census — National Archives' },
@@ -639,12 +640,16 @@ const verifiedRecords = {
     { title: 'Marriage', detail: 'Sarah Jane Burns and Anthony Metcalf · September 1862 (7 or 17; unresolved) · Registrar’s Office, City of Cork · father Patrick Burns, soldier, Royal Artillery', url: 'https://www.irishgenealogy.ie/view/?record_id=cima-3312224' },
     { title: 'Son’s birth', detail: 'Enoch Metcalf · 8 September 1874 · Altidore · mother Sarah Jane Metcalf, formerly Burns · Group Registration ID 8567511', url: 'https://www.irishgenealogy.ie/view/?record_id=cibi-8567511' },
   ],
+  'hannah-medcalf-enoch-daughter': [
+    { title: 'Death', detail: 'Hannah Metcalfe · 15 April 1933 · Stillorgan · spinster · age 26 · domestic servant · pulmonary tuberculosis 6 months, cardiac syncope · informant John Metcalfe, present at death · Group Registration ID 2811721', url: 'https://www.irishgenealogy.ie/view/?record_id=cide-2811721' },
+  ],
   'mary-king': [
     { title: 'Birth', detail: '24 March 1871 · George’s Avenue, Blackrock · Rathdown', url: 'https://www.irishgenealogy.ie/' },
     { title: 'Marriage', detail: 'Mary King and Enoch Medcalf · 23 July 1895 · Rathdown', url: 'https://www.irishgenealogy.ie/view/?record_id=cima-2226913' },
     { title: '1901 Census', detail: 'Mary Medcalf · age 30 · wife · 6 Galloping Green, Stillorgan', url: 'https://nationalarchives.ie/collections/search-the-census/census-record/#id=5536928&c20_year=1901', linkLabel: 'View 1901 census — National Archives' },
     { title: '1911 Census', detail: 'Mary Medcalf · age 40 · wife · married 15 years, with five children born and five living · 33 Stillorgan Road', url: 'https://nationalarchives.ie/collections/search-the-census/census-record/#id=454241&c20_year=1911', linkLabel: 'View 1911 census — National Archives' },
     { title: '1926 Census', detail: 'Mary Medcalf · age 53 · wife · Kilmacud Road, Stillorgan', url: 'https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=467573', linkLabel: 'View 1926 census — National Archives' },
+    { title: 'Death', detail: 'Mary Metcalf · 3 March 1952 · 3 Kilmacud Road, Stillorgan · widow of a gardener · age 81 · cerebral haemorrhage and hemiplegia · informant William King, present at death · Group Registration ID 1850156', url: 'https://www.irishgenealogy.ie/view/?record_id=cide-1850156' },
   ],
   'thomas-kavanagh': [
     { title: 'Marriage', detail: 'Thomas Kavanagh and Anne Carroll · 15 September 1889 · Rathdown', url: 'https://www.irishgenealogy.ie/view/?record_id=cima-2508907' },
