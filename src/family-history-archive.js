@@ -92,6 +92,13 @@ const archive = {
         recordLabel: 'View Evening Herald page at Newspapers.com',
       },
       {
+        title: 'Marriage to Catherine Kavanagh — 1925',
+        text: 'John Metcalfe married Catherine Kavanagh on 20 January 1925 at St John the Baptist, Blackrock — the same church where his brother William had married Catherine’s sister Mary in 1922: two brothers married two sisters. The register records John, a soldier, of Kilmacud Road, Stillorgan, son of Enoch Metcalfe, gardener; Catherine, of 59 Brookfield, Blackrock, daughter of Thomas Kavanagh, labourer, signed “K. Kavanagh”. Abraham McGuinness, who had witnessed William’s wedding, witnessed John’s too, with Annie Kavanagh. Catherine was born on 12 January 1899 at Sallynoggin to Thomas Kavanagh and Anne formerly Carroll, the same parents as Mary.',
+        evidence: 'verified_primary',
+        recordUrl: 'https://www.irishgenealogy.ie/view/?record_id=cima-1254586',
+        recordLabel: 'View 1925 marriage record — Irish Genealogy',
+      },
+      {
         title: 'In London in 1939',
         text: 'On 29 September 1939, the England and Wales Register recorded John Metcalfe at 2B Seagrave Road, Fulham. His date of birth is written as 11 February 1898, matching his established Irish birth record. He is marked as married and his occupation is recorded as “Railway Labourer H.W.” A crossed-out entry on the adjoining register page, referring the reader onward, appears to describe him as a railway relayer and heavy worker. The accompanying closed entries cannot be identified from these scans. A later report of his brother William’s fatal accident also placed William at 2B Seagrave Road in 1940; the shared address connects their London records but does not by itself establish who else lived there in September 1939.',
         evidence: 'verified_primary',
@@ -186,7 +193,7 @@ const archive = {
       },
       {
         title: 'Marriage and family — 1922 onward',
-        text: 'William married Mary Kavanagh in 1922. His Army service record includes an entry for Mary as his wife and an administrative marriage-allowance paper. The couple’s marriage record is linked below. His brother John later married Mary’s sister Catherine Kavanagh, creating a double connection between the Metcalfe and Kavanagh families.',
+        text: 'William married Mary Kavanagh on 25 June 1922 at St John the Baptist, Blackrock. The register records William Metcalfe, grocer’s assistant, of 59 Brookfield Buildings, and Mary of the same address, daughter of Thomas Kavanagh, labourer; the witnesses were Abraham McGuinness and Kate Kavanagh. The register names William’s father as “Edward Metcalfe, builder” rather than Enoch the gardener. Family hypothesis: Enoch, a traditional name with Protestant associations, may have been presented as the less noticeable Edward; no other record yet shows Enoch using Edward, so this remains a hypothesis, not an established alias. His Army service record includes an entry for Mary as his wife and an administrative marriage-allowance paper. His brother John later married Mary’s sister Catherine Kavanagh — two brothers married two sisters.',
         evidence: 'verified_primary',
         recordUrl: 'https://www.irishgenealogy.ie/view/?record_id=cima-1270171',
         recordLabel: 'View 1922 marriage record — Irish Genealogy',
@@ -526,7 +533,7 @@ const archive = {
       },
       {
         title: 'Marriage',
-        text: 'On 23 July 1895 he married Mary King at Christ Church, Carysfort/Blackrock. The marriage transcription records Enoch as a groom and names his father Anthony, a gardener. Mary’s father William King was a carpenter. Enoch later witnessed his son John’s marriage to Catherine Kavanagh in 1925.',
+        text: 'On 23 July 1895 he married Mary King at Christ Church, Carysfort, Blackrock. The register records Enoch Medcalf, groom, of Strand House, Clontarf — clearly Strand, not Straw — son of Anthony Medcalf, gardener; Mary King of 3 George’s Place, Blackrock, daughter of William King, carpenter. Enoch signed “Enoch Medcalf”. The witnesses were Samuel Flynn and Ellen King.',
         evidence: 'verified_primary',
         recordUrl: 'https://www.irishgenealogy.ie/view/?record_id=cima-2226913',
         recordLabel: 'View 1895 marriage record — Irish Genealogy',
@@ -546,7 +553,7 @@ const archive = {
         recordLabel: 'View 1939 death record — Irish Genealogy',
       },
     ],
-    notes: ['The death register gives Enoch’s age as “60 or 61” (entry 60) and “60 yrs” (entry 66), whereas the recorded 1874 birth implies age 65; the discrepancy is in the register itself and remains unresolved.', 'The marriage residence has been transcribed as “Straw House, Clontarf”. It has not been silently changed to “Strand House”.'],
+    notes: ['The death register gives Enoch’s age as “60 or 61” (entry 60) and “60 yrs” (entry 66), whereas the recorded 1874 birth implies age 65; the discrepancy is in the register itself and remains unresolved.'],
   },
   'anthony medcalf': {
     aliases: ['Anthony Metcalf', 'Anthony Metcalfe'],
@@ -610,6 +617,7 @@ const archiveKeyByPersonId = {
 const verifiedRecords = {
   'john-medcalf-enoch-son': [
     { title: '1939 Register', detail: 'John Metcalfe · born 11 February 1898 · married · railway labourer · 2B Seagrave Road, Fulham, London', url: '/family-archive/john-metcalfe-1939-register-entry.jpg', linkLabel: 'View 1939 Register image' },
+    { title: 'Marriage', detail: 'John Metcalfe, soldier, Kilmacud Road · Catherine Kavanagh, 59 Brookfield · 20 January 1925 · St John the Baptist, Blackrock · Group Registration ID 1254586', url: 'https://www.irishgenealogy.ie/view/?record_id=cima-1254586' },
     { title: 'Sister’s death registration', detail: 'John Metcalfe · informant, present at death · Hannah Metcalfe, 15 April 1933, Stillorgan · Group Registration ID 2811721', url: 'https://www.irishgenealogy.ie/view/?record_id=cide-2811721' },
   ],
   'william-metcalfe': [
@@ -632,7 +640,7 @@ const verifiedRecords = {
   ],
   'john-metcalfe': [
     { title: 'Birth', detail: '24 September 1925 · Rathdown · mother: Kavanagh', url: 'https://www.irishgenealogy.ie/' },
-    { title: 'Death', detail: '2 October 1930 · Rathdown · aged 5', url: 'https://www.irishgenealogy.ie/view/?record_id=cide-1710270' },
+    { title: 'Death', detail: 'John Metcalfe · 1 November 1930 · St Columcille’s Hospital, Loughlinstown · aged 5 · diphtheria toxaemia · Group Registration ID 1710270', url: 'https://www.irishgenealogy.ie/view/?record_id=cide-1710270' },
   ],
   'anthony-medcalf': [
     { title: 'Birth', detail: 'Enoch Metcalf · 8 September 1874 · Altidore · father Anthony Metcalf, herd · mother Sarah Jane Metcalf, formerly Burns · Group Registration ID 8567511', url: 'https://www.irishgenealogy.ie/view/?record_id=cibi-8567511' },
@@ -651,6 +659,7 @@ const verifiedRecords = {
     { title: 'Son’s birth', detail: 'Enoch Metcalf · 8 September 1874 · Altidore · mother Sarah Jane Metcalf, formerly Burns · Group Registration ID 8567511', url: 'https://www.irishgenealogy.ie/view/?record_id=cibi-8567511' },
   ],
   'hannah-medcalf-enoch-daughter': [
+    { title: 'Birth', detail: 'Hanna Metcalf · 21 June 1906 · Barn Elms, Rathfarnham · father Enoch Metcalf, “General Man” · mother Mary formerly King · Group Registration ID 367011', url: 'https://www.irishgenealogy.ie/view/?record_id=cibi-367011' },
     { title: 'Death', detail: 'Hannah Metcalfe · 15 April 1933 · Stillorgan · spinster · age 26 · domestic servant · pulmonary tuberculosis 6 months, cardiac syncope · informant John Metcalfe, present at death · Group Registration ID 2811721', url: 'https://www.irishgenealogy.ie/view/?record_id=cide-2811721' },
   ],
   'mary-king': [
@@ -662,10 +671,10 @@ const verifiedRecords = {
     { title: 'Death', detail: 'Mary Metcalf · 3 March 1952 · 3 Kilmacud Road, Stillorgan · widow of a gardener · age 81 · cerebral haemorrhage and hemiplegia · informant William King, present at death · Group Registration ID 1850156', url: 'https://www.irishgenealogy.ie/view/?record_id=cide-1850156' },
   ],
   'thomas-kavanagh': [
-    { title: 'Marriage', detail: 'Thomas Kavanagh and Anne Carroll · 15 September 1889 · Rathdown', url: 'https://www.irishgenealogy.ie/view/?record_id=cima-2508907' },
+    { title: 'Marriage', detail: 'Thomas Kavanagh and Anne Carroll · 15 September 1889 · St Joseph’s, Glasthule · Thomas labourer of Glenageary, son of Owen Kavanagh · Anne servant of Longford Lodge, daughter of Denis Carroll · Group Registration ID 2508907', url: 'https://www.irishgenealogy.ie/view/?record_id=cima-2508907' },
   ],
   'anne-carroll': [
-    { title: 'Marriage', detail: 'Anne Carroll and Thomas Kavanagh · 15 September 1889 · Rathdown', url: 'https://www.irishgenealogy.ie/view/?record_id=cima-2508907' },
+    { title: 'Marriage', detail: 'Anne Carroll and Thomas Kavanagh · 15 September 1889 · St Joseph’s, Glasthule · Anne servant of Longford Lodge, Glenageary, daughter of Denis Carroll · Group Registration ID 2508907', url: 'https://www.irishgenealogy.ie/view/?record_id=cima-2508907' },
   ],
   'owen-kavanagh': [
     { title: 'Death', detail: '4 July 1903 · Thomastown · Rathdown', url: 'https://www.irishgenealogy.ie/view/?record_id=cide-4645743' },
