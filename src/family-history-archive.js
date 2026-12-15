@@ -516,6 +516,13 @@ const archive = {
         recordUrl: 'https://www.irishgenealogy.ie/view/?record_id=cima-1270171',
         recordLabel: 'View 1922 marriage record — Irish Genealogy',
       },
+      {
+        title: 'The Kavanagh family and the McGuinness cousins',
+        text: 'The 1901 census places Thomas and Anne Kavanagh at Sallynoggin Road with six children: Owen, Alice, Denis, Elizabeth, Mary and Kate; Anne was born in County Meath. Mary’s elder sister Alice married Arthur “Artie” McGuinness, also recorded as Abraham or Abe, at Monkstown on 12 November 1911; her marriage registration names her father Thomas Kavanagh, labourer. Abraham witnessed both William and Mary’s wedding in 1922 and John and Catherine’s in 1925, as brother-in-law. Alice and Abraham had seven children between 1912 and 1925, three of whom died as babies and are commemorated on a Deansgrange stone. Their son Denis “Dinny” McGuinness served with the Irish Brigade in the Spanish Civil War, married in 1942, had ten children, and died at Sallynoggin in 2012 aged 98. Abraham, a British ex-soldier, died in 1933 aged 40; Alice died a widow in 1958 aged 67. Family memory kept the McGuinness cousins’ name alive even though the two families never met.',
+        evidence: 'verified_primary',
+        recordUrl: 'https://www.irishgenealogy.ie/view/?record_id=cima-1884365',
+        recordLabel: 'View Alice Kavanagh’s 1911 marriage record — Irish Genealogy',
+      },
     ],
     notes: [],
   },
@@ -675,6 +682,14 @@ const verifiedRecords = {
   ],
   'anne-carroll': [
     { title: 'Marriage', detail: 'Anne Carroll and Thomas Kavanagh · 15 September 1889 · St Joseph’s, Glasthule · Anne servant of Longford Lodge, Glenageary, daughter of Denis Carroll · Group Registration ID 2508907', url: 'https://www.irishgenealogy.ie/view/?record_id=cima-2508907' },
+  ],
+  'alice-kavanagh-mcguinness': [
+    { title: 'Marriage', detail: 'Alice Kavanagh and Arthur “Artie” McGuinness · 12 November 1911 · Monkstown · father Thomas Kavanagh, labourer · Group Registration ID 1884365', url: 'https://www.irishgenealogy.ie/view/?record_id=cima-1884365' },
+    { title: 'Death', detail: 'Alice McGuiness · 10 August 1958 · St Kevin’s Hospital, late of 36 McCabes Villas, Booterstown · widow · age 67 · Group Registration ID 2080046', url: 'https://www.irishgenealogy.ie/view/?record_id=cide-2080046' },
+  ],
+  'abraham-mcguinness': [
+    { title: 'Marriage', detail: 'Arthur “Artie” McGuinness and Alice Kavanagh · 12 November 1911 · Monkstown · dairy boy, Georges Avenue, Blackrock · father Hugh McGuinness, gardener · Group Registration ID 1884365', url: 'https://www.irishgenealogy.ie/view/?record_id=cima-1884365' },
+    { title: 'Death', detail: 'Abraham McGuiness · 12 April 1933 · Leopardstown Park Hospital, Stillorgan, from Blackrock · married · age 40 · British ex-soldier · Group Registration ID 2810930', url: 'https://www.irishgenealogy.ie/view/?record_id=cide-2810930' },
   ],
   'owen-kavanagh': [
     { title: 'Death', detail: '4 July 1903 · Thomastown · Rathdown', url: 'https://www.irishgenealogy.ie/view/?record_id=cide-4645743' },
