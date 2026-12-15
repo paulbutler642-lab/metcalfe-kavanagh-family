@@ -571,7 +571,7 @@ const archive = {
         evidence: 'corroborated_family_history',
       },
     ],
-    notes: ['The marriage register records both Anthony and Sarah Jane as “full age”, meaning at least 21; it does not provide either person’s exact age or date of birth.', 'The couple’s residence wording is difficult to read in the surviving image and has not been presented as a certain transcription.', 'A possible later John and Mary Metcalf household at Kilquade remains a research lead only. Mary is not shown as Anthony’s stepmother and their children are not shown as his half-siblings.', 'Other Wicklow Metcalf families remain unconnected until evidence establishes a relationship.'],
+    notes: ['The marriage register records both Anthony and Sarah Jane as “full age”, meaning at least 21; it does not provide either person’s exact age or date of birth.', 'A possible later John and Mary Metcalf household at Kilquade remains a research lead only. Mary is not shown as Anthony’s stepmother and their children are not shown as his half-siblings.', 'Other Wicklow Metcalf families remain unconnected until evidence establishes a relationship.'],
   },
   'sarah jane metcalf': {
     aliases: ['Sarah Jane Burns', 'Sarah Jane Byrne', 'Sarah Jane Byrnes'],
