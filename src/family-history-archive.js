@@ -437,7 +437,7 @@ const archive = {
   'edward medcalf': {
     aliases: ['Edward Metcalf', 'Edward Metcalfe'],
     heading: 'Born at Galloping Green',
-    summary: 'Edward Medcalf was born at Galloping Green, Stillorgan, in 1900, the son of Enoch Medcalf and Mary King.',
+    summary: 'Edward Medcalf was born at Galloping Green, Stillorgan, on 4 October 1900, the son of Enoch Medcalf and Mary King.',
     chapters: [
       {
         title: 'Charged after the Ballsbridge hold-up — 1 March 1922',
@@ -456,8 +456,17 @@ const archive = {
       },
       {
         title: 'Birth and baptism',
-        text: 'Edward’s birth has been transcribed as 24 October 1900 at Galloping Green, Stillorgan. YouWho gives 4 October 1900; the exact birth and baptism dates remain unresolved pending comparison with the original registers. He was the son of Enoch Medcalf and Mary King. A surviving image of his baptismal-register entry was supplied directly to the family by YouWho.ie, the Stillorgan local-history website.',
-        evidence: 'research_lead',
+        text: 'Edward was born on 4 October 1900 at Galloping Green, Stillorgan. His civil birth registration (entry 115, Stillorgan district; Group Registration ID 102576) names his father as Enoch Medcalf, gardener, of Galloping Green, and his mother as Mary Medcalf, formerly King; Enoch was the informant and the birth was registered on 20 November 1900. A baptism transcript giving 24 October 1900 is therefore treated as an error. A surviving image of his baptismal-register entry was supplied directly to the family by YouWho.ie, the Stillorgan local-history website.',
+        evidence: 'verified_primary',
+        recordUrl: 'https://www.irishgenealogy.ie/view/?record_id=cibi-102576',
+        recordLabel: 'View 1900 birth record — Irish Genealogy',
+      },
+      {
+        title: 'A different Edward — rejected identification',
+        text: 'An Edward Metcalf who died at Grange Gorman Mental Hospital on 23 June 1952, aged 51, has sometimes been identified with this Edward. The registers reject that identification: the Grangegorman Edward was a motor driver of 19 Camden Road, Dublin, who married Anne Ratcliffe at Howth on 24 June 1933, and his marriage registration names his father as Noel Medcalfe, a steward — not Enoch. His similar age and motor-trade occupation explain the confusion. Edward son of Enoch’s own marriage and death have not yet been found.',
+        evidence: 'verified_primary',
+        recordUrl: 'https://www.irishgenealogy.ie/view/?record_id=cima-1196449',
+        recordLabel: 'View the 1933 marriage record that rejects the identification — Irish Genealogy',
       },
       {
         title: 'Childhood household',
@@ -610,6 +619,7 @@ const verifiedRecords = {
     { title: 'National Army Census', detail: '1922 · Corporal, Infantry · attested 12 July 1922 at Dundalk · paybook no. 19818', url: '/family-archive/william-metcalfe-army-records/#national-army-census', linkLabel: 'Read the census entry and service-file guide' },
   ],
   'edward-medcalf': [
+    { title: 'Birth', detail: 'Edward Medcalf · 4 October 1900 · Galloping Green, Stillorgan · father Enoch Medcalf, gardener · mother Mary formerly King · Group Registration ID 102576', url: 'https://www.irishgenealogy.ie/view/?record_id=cibi-102576' },
     { title: 'Baptism', detail: 'Edward Medcalf · 1900 · Galloping Green, Stillorgan', url: '/family-archive/edward-medcalf-baptism-register-youwho.jpg', linkLabel: 'View baptismal register image' },
     { title: '1901 Census', detail: 'Edward Medcalf · infant son · 6 Galloping Green, Stillorgan', url: 'https://nationalarchives.ie/collections/search-the-census/census-record/#id=5536924&c20_year=1901', linkLabel: 'View family household — National Archives' },
     { title: '1911 Census', detail: 'Edward Medcalf · son · 33 Stillorgan Road', url: 'https://nationalarchives.ie/collections/search-the-census/census-record/#id=454237&c20_year=1911', linkLabel: 'View family household — National Archives' },
