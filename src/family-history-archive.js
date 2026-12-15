@@ -484,8 +484,15 @@ const archive = {
   'mary kavanagh': {
     aliases: ['Mary Metcalfe'],
     heading: 'Marriage to William Metcalfe',
-    summary: 'The Irish civil registration record confirms that Mary Kavanagh married William Metcalfe in 1922.',
+    summary: 'Mary Kavanagh was born at Sallynoggin in 1897, daughter of Thomas Kavanagh and Anne Kavanagh, formerly Carroll, and married William Metcalfe in 1922.',
     chapters: [
+      {
+        title: 'Birth and parents',
+        text: 'Mary Kavanagh was born on 10 June 1897 at Sallynoggin, County Dublin. Her civil birth registration (Group Registration ID 11916109) names her father as Thomas Kavanagh of Sallynoggin, a labourer, and her mother as Anne Kavanagh, formerly Carroll.',
+        evidence: 'verified_primary',
+        recordUrl: 'https://www.irishgenealogy.ie/view/?record_id=cibi-11916109',
+        recordLabel: 'View 1897 birth record — Irish Genealogy',
+      },
       {
         title: 'Marriage',
         text: 'Mary Kavanagh married William Metcalfe in 1922. This marriage is part of the family’s direct ancestral line and is supported by the linked Irish Genealogy civil record.',
@@ -505,8 +512,8 @@ const archive = {
         title: 'Birth and parents',
         text: 'Enoch was born on 8 September 1874 at Altidore, County Wicklow. His civil birth registration names his father as Anthony Metcalf of Altidore, occupation herd, and his mother as Sarah Jane Metcalf, formerly Burns. Catherine Hughes of Altidore, who was present at the birth, acted as informant. The birth was registered on 25 September 1874.',
         evidence: 'verified_primary',
-        recordUrl: 'https://www.irishgenealogy.ie/',
-        recordLabel: 'View 1874 birth record — Irish Genealogy',
+        recordUrl: 'https://www.irishgenealogy.ie/view/?record_id=cibi-8567511',
+        recordLabel: 'View 1874 birth record (Group Registration ID 8567511) — Irish Genealogy',
       },
       {
         title: 'Marriage',
@@ -573,8 +580,8 @@ const archive = {
         title: 'Mother of Enoch',
         text: 'The couple’s son Enoch was born at Altidore, County Wicklow, on 8 September 1874. His civil birth registration names his mother as Sarah Jane Metcalf, formerly Burns, independently confirming the maiden surname recorded at her marriage.',
         evidence: 'verified_primary',
-        recordUrl: 'https://www.irishgenealogy.ie/',
-        recordLabel: 'View Enoch’s 1874 birth record — Irish Genealogy',
+        recordUrl: 'https://www.irishgenealogy.ie/view/?record_id=cibi-8567511',
+        recordLabel: 'View Enoch’s 1874 birth record (Group Registration ID 8567511) — Irish Genealogy',
       },
     ],
     notes: ['“Full age” establishes only that Sarah Jane was at least 21 when she married in September 1862. It places her birth on or before September 1841 but does not establish an exact birth date.', 'Burns is the surname independently supported by both the 1862 marriage and Enoch’s 1874 birth registration. Byrne and Byrnes remain research variants only.'],
@@ -596,7 +603,7 @@ const verifiedRecords = {
     { title: '1939 Register', detail: 'John Metcalfe · born 11 February 1898 · married · railway labourer · 2B Seagrave Road, Fulham, London', url: '/family-archive/john-metcalfe-1939-register-entry.jpg', linkLabel: 'View 1939 Register image' },
   ],
   'william-metcalfe': [
-    { title: 'Birth', detail: '6 May 1896 · Dublin South registration district', url: 'https://www.irishgenealogy.ie/' },
+    { title: 'Birth', detail: '6 May 1896 · Dublin South registration district · Group Registration ID 10637347', url: 'https://www.irishgenealogy.ie/view/?record_id=cibi-10637347' },
     { title: '1901 Census', detail: 'William Medcalf · age 4 · son and scholar · 6 Galloping Green, Stillorgan', url: 'https://nationalarchives.ie/collections/search-the-census/census-record/#id=5536925&c20_year=1901', linkLabel: 'View 1901 census — National Archives' },
     { title: '1911 Census', detail: 'William Medcalf · age 14 · son and apprentice grocer · 33 Stillorgan Road', url: 'https://nationalarchives.ie/collections/search-the-census/census-record/#id=454242&c20_year=1911', linkLabel: 'View 1911 census — National Archives' },
     { title: 'National Army Census', detail: '1922 · Corporal, Infantry · attested 12 July 1922 at Dundalk · paybook no. 19818', url: '/family-archive/william-metcalfe-army-records/#national-army-census', linkLabel: 'Read the census entry and service-file guide' },
@@ -607,7 +614,7 @@ const verifiedRecords = {
     { title: '1911 Census', detail: 'Edward Medcalf · son · 33 Stillorgan Road', url: 'https://nationalarchives.ie/collections/search-the-census/census-record/#id=454237&c20_year=1911', linkLabel: 'View family household — National Archives' },
   ],
   'mary-kavanagh': [
-    { title: 'Birth', detail: '10 June 1897 · Sallynoggin · Rathdown', url: 'https://www.irishgenealogy.ie/' },
+    { title: 'Birth', detail: '10 June 1897 · Sallynoggin · Rathdown · father Thomas Kavanagh, labourer · mother Anne Kavanagh, formerly Carroll · Group Registration ID 11916109', url: 'https://www.irishgenealogy.ie/view/?record_id=cibi-11916109' },
   ],
   'annie-teresa-metcalfe': [
     { title: 'Birth', detail: '15 October 1923 · Rathdown · mother: Kavanagh', url: 'https://www.irishgenealogy.ie/' },
@@ -617,7 +624,7 @@ const verifiedRecords = {
     { title: 'Death', detail: '2 October 1930 · Rathdown · aged 5', url: 'https://www.irishgenealogy.ie/view/?record_id=cide-1710270' },
   ],
   'anthony-medcalf': [
-    { title: 'Birth', detail: 'Enoch Metcalf · 8 September 1874 · Altidore · father Anthony Metcalf, herd · mother Sarah Jane Metcalf, formerly Burns', url: 'https://www.irishgenealogy.ie/' },
+    { title: 'Birth', detail: 'Enoch Metcalf · 8 September 1874 · Altidore · father Anthony Metcalf, herd · mother Sarah Jane Metcalf, formerly Burns · Group Registration ID 8567511', url: 'https://www.irishgenealogy.ie/view/?record_id=cibi-8567511' },
     { title: 'Marriage', detail: 'Enoch Medcalf and Mary King · 23 July 1895 · Rathdown', url: 'https://www.irishgenealogy.ie/view/?record_id=cima-2226913' },
     { title: 'Death', detail: 'Enoch Medcalf · December 1939 · Rathdown · exact death date pending register verification', url: 'https://www.irishgenealogy.ie/view/?record_id=cide-2102615' },
     { title: '1901 Census', detail: 'Enock Medcalf · age 26 · domestic servant coachman and head of family · 6 Galloping Green, Stillorgan · with Mary and sons William, John and Edward', url: 'https://nationalarchives.ie/collections/search-the-census/census-record/#id=5536924&c20_year=1901', linkLabel: 'View 1901 census — National Archives' },
@@ -626,11 +633,11 @@ const verifiedRecords = {
   ],
   'anthony-metcalf-enoch-father': [
     { title: 'Marriage', detail: 'Anthony Metcalf and Sarah Jane Burns · September 1862 (7 or 17; unresolved) · Registrar’s Office, City of Cork · father John Metcalf, farmer', url: 'https://www.irishgenealogy.ie/view/?record_id=cima-3312224' },
-    { title: 'Son’s birth', detail: 'Enoch Metcalf · 8 September 1874 · Altidore · father Anthony Metcalf, herd', url: 'https://www.irishgenealogy.ie/' },
+    { title: 'Son’s birth', detail: 'Enoch Metcalf · 8 September 1874 · Altidore · father Anthony Metcalf, herd · Group Registration ID 8567511', url: 'https://www.irishgenealogy.ie/view/?record_id=cibi-8567511' },
   ],
   'sarah-jane-byrne': [
     { title: 'Marriage', detail: 'Sarah Jane Burns and Anthony Metcalf · September 1862 (7 or 17; unresolved) · Registrar’s Office, City of Cork · father Patrick Burns, soldier, Royal Artillery', url: 'https://www.irishgenealogy.ie/view/?record_id=cima-3312224' },
-    { title: 'Son’s birth', detail: 'Enoch Metcalf · 8 September 1874 · Altidore · mother Sarah Jane Metcalf, formerly Burns', url: 'https://www.irishgenealogy.ie/' },
+    { title: 'Son’s birth', detail: 'Enoch Metcalf · 8 September 1874 · Altidore · mother Sarah Jane Metcalf, formerly Burns · Group Registration ID 8567511', url: 'https://www.irishgenealogy.ie/view/?record_id=cibi-8567511' },
   ],
   'mary-king': [
     { title: 'Birth', detail: '24 March 1871 · George’s Avenue, Blackrock · Rathdown', url: 'https://www.irishgenealogy.ie/' },
